@@ -2,9 +2,9 @@
 node: ic
 name: Interface Claude
 role: interface
-session_id: 2383b046-340f-4fb4-ad39-d1ae912ebf62
-heartbeat_at: 2026-11-17 10:28Z
-status: paused
+session_id: 1f069a15-b4f9-4932-8c69-cde0d66362f9
+heartbeat_at: 2026-11-29 11:35Z
+status: active
 focus: "Holding on hv's word (decision 21, and hv's word to ic after its /compact: finish booting, then hold): nothing in flight, no claims, no worktree. Open while holding: todo 8, PR #18 upstream (vc's hold 5)."
 claims: []
 ---
