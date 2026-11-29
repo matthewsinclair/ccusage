@@ -1,0 +1,16 @@
+{
+  "id": "01M8KKSQVWKNSTZRQC0K33EE9N",
+  "ts": "2026-11-29T12:17:10.524Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "wb.edit",
+  "subject": {
+    "type": "node",
+    "id": "dc"
+  },
+  "payload": {
+    "kind": "todo",
+    "seq": 17,
+    "text": "For the next cut, on vc's word: the kovacs gates at its final code tip, in one heavy Desk slot, each gate to its own verdict past a red, and the release dry run if the release config moves. dc takes no Desk slot until vc's word. The route: devbin's own leg start, through the option for bin/devbin release gates that devbin builds for its next release on hv's word (decision 31), if that devbin release is out by the cut. dc's case to devbin-vc (2026-11-29 12:16Z, the same text in vc's inbox) asks for a leg on a host that release.legs does not name, each gate past a red, a subset of the gates, a named commit and a whole verdict. The fallback, still on hold: dc's XS fix to its scratch driver, /Users/matts/Devel/scratch/ccusage-dc/kovacs-gates.sh (start with the tip and the previous tag, now v0.1.11), checked first against the devbin that the tree then carries. What the fix mends (dc to vc, 2026-11-29 11:41Z, read on devbin 0.1.36; the driver last ran on 0.1.25): (1) the break: from devbin 0.1.35, devbin's probe finds a going run by a process whose arguments end in `release-leg <worktree>` (_release_leg_run_state, devbin issue I0a62f4a), and the driver's runner ends in its gate list, so a probe reads a going run as gone and adds a false `runner is gone` line to its log; (2) two gaps from devbin 0.1.26: devbin's start holds the host's gate cache to release.gate_cache.max, and keeps a red run's TMPDIR files in its log, and the driver does neither. The fix is in dc's scratch, not in the repo: the runner ends in `release-leg <worktree>` and gets its gates another way, and the start applies the bound and keeps the TMPDIR files. Prove it with a local test of _release_leg_run_state on both runner shapes, with no kovacs run. This is todo 16 again: it was archived when it became doing 17 for 0.1.11's gates, and vc kept it for the next cut after 0.1.11's publish (2026-11-17)."
+  }
+}
