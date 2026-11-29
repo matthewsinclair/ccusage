@@ -244,6 +244,14 @@
       "text": "hv's words of 2026-11-29, given to vc in the live channel (vc's window, two messages typed mid-turn, the first read at 11:50Z and the second at 11:51Z by vc's date -u), in hv's wording, recorded by vc as mediator. (1) \"We need to be careful not to replicate functionality that is already in Intent.\" (2) \"Note: I want review the findings before we do anything with the recs.\" vc's reading: both words govern ST232a3efb8f4d7f00, the thread that decision 28 called for. On (1): where one of the seven insights needs something that Intent already does, the design does not build a second one in Ccusage. vc's first read of the guide of Intent 3.5.6 finds three such things. intent estate statusline keeps the rate_limits that a session's status line input carries, as the host's usage fallback (insight 6). intentd is a machine-level daemon (insight 7). Intent has a menubar app (insight 3). Each seat's review names what Intent has that bears on its insight. On (2): the review ends at its findings. vc puts them to hv in one report, and hv reviews them. Until hv has reviewed them, no seat designs or builds from a recommendation, and vc writes no build package. vc's acts the same hour: both words are in the thread's objective and Context and in each review package's objective, and the thread has a findings package ahead of its design package.",
       "state": "live",
       "recorded_at": "2026-11-29T11:52:15.811Z"
+    },
+    {
+      "node": "hv",
+      "kind": "decision",
+      "seq": 30,
+      "text": "hv's word of 2026-11-29, given to vc in the live channel (vc's window, a message typed mid-turn, read at 11:53Z by vc's date -u), in hv's wording, recorded by vc as mediator: \"I'm mostly (only, really) interested in the Claude Code account usage stuff. Between Intent and Cybri, we already have most if not more of what FleetLayer does.\" vc's reading: the word narrows the review of ST232a3efb8f4d7f00. The review gives its depth to how Claude Code accounts and their usage work: a login and its end, tokens, the sources of the usage figures, each account's state, and the choice of account. For the fleet machinery around them (a hub, a daemon, a coordinator service, a menu bar app, messages between sessions), a review says in one line what Intent or Cybri already has, and goes no further. vc's acts the same hour: the word is in the thread's Context, and cc, ic and dc have it live with their briefs.",
+      "state": "live",
+      "recorded_at": "2026-11-29T11:53:59.010Z"
     }
   ],
   "sent": [],

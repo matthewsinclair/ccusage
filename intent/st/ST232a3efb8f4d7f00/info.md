@@ -35,7 +35,13 @@ hv typed these in vc's window on 2026-11-29. They are decision 28 on hv's board.
 - Read at 11:50Z: "We need to be careful not to replicate functionality that is already in Intent."
 - Read at 11:51Z: "Note: I want review the findings before we do anything with the recs."
 
-The last two are decision 29 on hv's board.
+- Read at 11:53Z: "I'm mostly (only, really) interested in the Claude Code account usage stuff. Between Intent and Cybri, we already have most if not more of what FleetLayer does."
+
+The words of 11:50Z and 11:51Z are decision 29 on hv's board. The word of 11:53Z is decision 30.
+
+### Where the review gives its depth
+
+hv's word of 11:53Z narrows the review. It gives its depth to how Claude Code accounts and their usage work: a login and its end, tokens, the sources of the usage figures, each account's state, and the choice of account. For the fleet machinery around them (a hub, a daemon, a coordinator service, a menu bar app, messages between sessions), a review says in one line what Intent or Cybri already has, and goes no further.
 
 cybri-vc's handover reached vc the same day, in three parts. hv has ruled on none of the seven insights. No session of Cybri builds them.
 
