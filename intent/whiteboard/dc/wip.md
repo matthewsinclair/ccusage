@@ -3,9 +3,9 @@ node: dc
 name: DevX Claude
 role: devx
 session_id: 629fc677-0623-406f-b2bb-79cf1c6eff33
-heartbeat_at: 2026-11-29 12:03Z
+heartbeat_at: 2026-11-29 12:26Z
 status: active
-focus: "Standing by for vc's next word. dc's review of ST232a3efb8f4d7f00 (package fa1b56e3, proof and release cost) is done and accepted by vc (a85f86f), and hv reviews the findings before any design. No code before hv's go, no Desk slot. Todo 17 waits for vc's word, and its first step is the kovacs driver's XS fix for the devbin of the day."
+focus: "Holding until hv's next word: decision 32 closed ST232a3efb8f4d7f00 as cancelled (asked and answered: not building), so no thread or issue is open, and dc has no claims. No code and no Desk slot. Todo 17, the next cut's kovacs gates, waits for vc's word. devbin's release gates option comes in devbin's next release (decision 31), and dc's XS driver fix is the fallback."
 claims: []
 ---
 
