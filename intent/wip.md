@@ -1,5 +1,5 @@
 ---
-verblock: "2026-11-24T10:47:02Z:v0.49: vc - closed on hv's word (27); usage-rules line 18 deleted"
+verblock: "2026-11-29T11:39:37Z:v0.50: vc - decision 28: account management review and design next"
 ---
 
 # Work In Progress
@@ -8,9 +8,11 @@ DOING and TODO only; finished work lives in its commit, its closed issue or its 
 
 ## Current Focus
 
-**No thread or issue open: every seat holds until hv's next word (decision 27 closed the 2026-11-24 session)**
+**No thread open yet: a review and design step on Claude Code account management comes next, in a new thread (hv's decision 28, 2026-11-29)**
 
-- The next release waits for hv's word to cut. Before it, dc runs the kovacs gates at its final code tip (dc's todo 17). Its first step checks dc's kovacs driver against the devbin that the tree then carries (0.1.30 since 73b6eb9).
+- hv's research for that step comes to vc from cybri-vc, after cybri-vc's compact. vc reads it, makes the thread and sends each seat its part by remit. Until then cc, ic and dc stand by.
+- No seat starts design review before the research reaches vc. No seat writes code before hv's go.
+- The next release waits for hv's word to cut. Before it, dc runs the kovacs gates at its final code tip (dc's todo 17). Its first step checks dc's kovacs driver against the devbin that the tree then carries (0.1.36 since 33be2b9).
 - From devbin-vc, for that cut: devbin 0.1.25 renders a formula's install as `cp_r`. From 0.1.26, the release gates empty their build cache before a run when it holds more than `release.gate_cache.max` (12G unless the project declares another). If one Ccusage build is larger, the project declares a larger size, or every gate run builds cold.
 
 ## Active Steel Threads

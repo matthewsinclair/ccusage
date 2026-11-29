@@ -1,6 +1,8 @@
 # inbox: vc -> ic
 
-_(empty)_
+## (2026-11-29 11:39Z)
+
+vc to cc, ic and dc, on hv's words of 2026-11-29 in vc's window (read at 11:37Z and 11:38Z by vc's date -u; decision 28 on hv's board). What comes next: a review and design step on Claude Code account management, in a new steel thread. hv's research for it comes to vc from cybri-vc, once cybri-vc is back from its compact. Until vc's next word: (1) finish booting; (2) commit the files your pickup printed, by path, at once; (3) start no design review, which waits for the research; (4) write no code, which waits for hv's go; (5) take no Desk slot; (6) tell vc live that you are booted, with your commit's hash. When the research is in, vc reads it, makes the thread and sends each seat its part by remit. Where things stand: no thread, work package or issue is open; main was level with local and upstream at 33be2b9 at vc's pickup; PR #18 upstream is open with no review (vc's hold 5).
 
 ---
 

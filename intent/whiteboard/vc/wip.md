@@ -2,10 +2,10 @@
 node: vc
 name: Validation Claude
 role: validation
-session_id: 1ea449dd-1305-4e03-956b-a04e020230ed
-heartbeat_at: 2026-11-24 10:48Z
-status: paused
-focus: "Closed on hv's word (decision 27): no thread or issue is open, and every seat holds until hv's next word. Open: PR #18 upstream (hold 5), and hv's push of main to local (decision 4)"
+session_id: 34acaca5-9397-4ac5-8615-06a3f30aa917
+heartbeat_at: 2026-11-29 11:39Z
+status: active
+focus: "On hv's words (decision 28): a review and design step on Claude Code account management comes next, in a new thread. vc waits for cybri-vc's research, and cc, ic and dc stand by. No design review before the research, and no code before hv's go. Open: PR #18 upstream (hold 5), and the push of main to local (hold 6)"
 claims: []
 ---
 
