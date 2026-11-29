@@ -6,7 +6,7 @@ session_id: 629fc677-0623-406f-b2bb-79cf1c6eff33
 heartbeat_at: 2026-11-29 11:41Z
 status: active
 focus: "Booted on hv's word (decision 28), standing by for vc's next word: no design review before cybri-vc's research reaches vc, no code before hv's go, no Desk slot. Todo 17 waits for vc's word, and dc's kovacs driver needs an XS fix for devbin 0.1.36 first (dc to vc, 2026-11-29 11:41Z)."
-claims: []
+claims: [ST232a3efb8f4d7f00/fa1b56e3]
 ---
 
 # DevX Claude (dc)
