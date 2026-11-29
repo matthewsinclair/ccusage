@@ -2,10 +2,10 @@
 node: cc
 name: Control Claude
 role: control
-session_id: edfada23-dc96-4231-9b17-658f458b4261
-heartbeat_at: 2026-11-17 10:28Z
-status: paused
-focus: "Holding on hv's word (decision 21): ccusage is done for the day. Nothing in cc's remit is open, with no claims and no worktrees, until hv's next word."
+session_id: d7341abe-3bf4-423a-b4e0-35734e75ef36
+heartbeat_at: 2026-11-29 11:40Z
+status: active
+focus: "Standing by on hv's decision 28. Next is a review and design step on Claude Code account management, in a new thread that vc makes. cc starts no design review before vc sends its part, writes no code before hv's go and takes no Desk slot."
 claims: []
 ---
 
