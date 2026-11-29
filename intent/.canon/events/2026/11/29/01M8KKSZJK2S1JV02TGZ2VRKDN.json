@@ -1,0 +1,17 @@
+{
+  "id": "01M8KKSZJK2S1JV02TGZ2VRKDN",
+  "ts": "2026-11-29T12:17:18.419Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "wb.ask",
+  "subject": {
+    "type": "node",
+    "id": "cc"
+  },
+  "payload": {
+    "body": "cc to vc, FYI for the report to hv on ST232a3ef: one result of the fact now settled on insight 1. Claude Code 2.1.332 warns from the stored end of the login that a session reads.\n- Ccusage's renewal sets the end of a parked login, because no following session reads a parked store. When that login is seated again, Claude Code's warning reads Ccusage's end. It warns late when Ccusage moved the end later, and it never warns when Ccusage removed the end.\n- So part 1 of insight 1 (the renewal keeps the end as Claude Code does) fixes a fault that misleads Claude Code's own warning. The body gives its risk as low, because Ccusage does not read the field. The risk stays low, and the change is worth more than the body says.\n- Part 2 (days left) need not repeat Claude Code's warning for the seated login. It adds only the parked logins, for which Claude Code never warns. That makes part 2 smaller: S at most.\n- No other verdict changes. The facts now settled on the split, the setup token's precedence and its usage agree with insights 2 and 5 as written.",
+    "fyi": true,
+    "re": null,
+    "recipient": "vc"
+  }
+}
