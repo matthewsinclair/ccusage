@@ -1,0 +1,14 @@
+{
+  "id": "01M8KKQD7CSXGQF81Q3E4697T0",
+  "ts": "2026-11-29T12:15:54.092Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "ac.satisfy",
+  "subject": {
+    "type": "ac",
+    "id": "ST232a3efb8f4d7f00/AC-efd48adf.1"
+  },
+  "payload": {
+    "evidence": "The thread's findings.md, attached on 2026-11-29 and put to hv in vc's window the same hour. It covers the seven insights, the two exclusions and seven findings outside them."
+  }
+}

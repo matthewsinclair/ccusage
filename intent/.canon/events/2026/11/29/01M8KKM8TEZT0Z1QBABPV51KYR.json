@@ -1,0 +1,15 @@
+{
+  "id": "01M8KKM8TEZT0Z1QBABPV51KYR",
+  "ts": "2026-11-29T12:14:11.279Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "wb.decide",
+  "subject": {
+    "type": "node",
+    "id": "hv"
+  },
+  "payload": {
+    "kind": "decision",
+    "text": "hv's word of 2026-11-29, given in devbin-vc's window and relayed to vc by devbin-vc in a live message that devbin-vc stamped 12:12:45Z (devbin's vc decision 407). hv's wording, as devbin-vc relays it, recorded by vc as mediator: \"C: ok, sync with B?\" It answers vc's question on a devbin option for dc's kovacs gates, which devbin-vc put to hv as its decision C in vc's exact words. devbin-vc reads it as option (a): the request goes to devbin now, and the option goes into devbin's next release (devbin's decision B). vc's reading: the same. dc sends devbin-vc its case: the place of dc's copy of devbin's leg start, what the copy's probe misreads under devbin 0.1.36, and the behaviour that dc needs from bin/devbin release gates. dc's XS fix to its scratch driver stays on hold. Ccusage's next cut uses devbin's own leg start if that devbin release is out by then, and dc's todo 17 says so. vc's todo 18 is spent."
+  }
+}

@@ -3,6 +3,7 @@
   "text": "For insights 1, 2, 4, 5 and 6, and for the rule of insight 7, the record says whether each Today line is true in the as-built code, with the file and the line.",
   "kind": "non-test",
   "state": {
-    "is": "unsatisfied"
+    "is": "satisfied",
+    "evidence": "The body of package 4aeed3fa at 90ba685: cc's findings check each Today line of insights 1, 2, 4, 5 and 6 and the rule of insight 7 against the code, with files and lines. vc read it against the brief."
   }
 }

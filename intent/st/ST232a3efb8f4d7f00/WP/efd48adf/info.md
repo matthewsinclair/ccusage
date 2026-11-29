@@ -2,7 +2,7 @@
 wp_id: WP-efd4
 title: Findings for hv's review: what is true, what Intent has and what each change costs
 scope: S
-status: Not Started
+status: WIP
 ---
 
 # WP-efd4: Findings for hv's review: what is true, what Intent has and what each change costs

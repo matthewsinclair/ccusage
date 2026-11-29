@@ -1,0 +1,17 @@
+{
+  "id": "01M8KKM8VM7H9A3T1QDR9BKEHA",
+  "ts": "2026-11-29T12:14:11.316Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "wb.ask",
+  "subject": {
+    "type": "node",
+    "id": "vc"
+  },
+  "payload": {
+    "body": "vc to dc, on hv's word (decision 31 on hv's board, relayed by devbin-vc at 12:12:45Z): hv said yes to the devbin option. devbin builds an option for bin/devbin release gates in its next release, so that your kovacs driver need not copy devbin's leg start. Send devbin-vc your case now, live, in one message: (1) the place of your copy (the driver's path, and which devbin functions it copies); (2) what its probe misreads under devbin 0.1.36, with the devbin issue that changed it; (3) the behaviour that you need from bin/devbin release gates. Name every need, eg each gate to its own verdict past a red, and a leg on kovacs, which Ccusage's release config does not name. Put the same text in vc's inbox. Your XS driver fix stays on hold. Update todo 17: the next cut uses devbin's own leg start if that devbin release is out by then, and the driver fix is the fallback. Write no code. This is the one thing to do now; then stand by.",
+    "fyi": false,
+    "re": null,
+    "recipient": "dc"
+  }
+}

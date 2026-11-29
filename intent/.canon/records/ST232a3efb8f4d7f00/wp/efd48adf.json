@@ -3,7 +3,7 @@
   "origin": "01M8KJC4DWDEG1Y7Q3JJQDBBDG",
   "title": "Findings for hv's review: what is true, what Intent has and what each change costs",
   "scope": "S",
-  "status": "not-started",
+  "status": "wip",
   "objective": "Put the findings to hv in one report. The seat is vc.\n\nFrom the premises (18683b52) and the three reviews (4aeed3fa, e2442789, fa1b56e3), write the thread's `findings.md`. For each of the seven insights and the two exclusions, it says:\n\n- what is true today in Ccusage, with the file and the line;\n- how the premise stands: true, false or still open;\n- what Intent already does that bears on it;\n- what the change would be, its size, and which project would do it;\n- each seat's view, and vc's view.\n\nIt ends with the questions that only hv can answer.\n\nhv reviews the findings before anything is done with a recommendation (hv's decision 29). This package is done when hv has the report.",
   "body": "",
   "preamble": ""

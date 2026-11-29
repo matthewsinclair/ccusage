@@ -3,10 +3,10 @@ node: vc
 name: Validation Claude
 role: validation
 session_id: 34acaca5-9397-4ac5-8615-06a3f30aa917
-heartbeat_at: 2026-11-29 11:53Z
+heartbeat_at: 2026-11-29 12:15Z
 status: active
-focus: "ST232a3efb8f4d7f00 (hv's decisions 28 and 29): the review of FleetLayer's account handling is running. vc settles the outside premises (18683b52), then puts the findings to hv (efd48adf). cc, ic and dc review their parts. hv reviews the findings before anything is done with a recommendation. No code before hv's go. Open: PR #18 upstream (hold 5), and the push of main to local (hold 6)"
-claims: [ST232a3efb8f4d7f00/18683b52]
+focus: "ST232a3efb8f4d7f00: the review is done, and the findings are with hv (findings.md). hv reviews them before anything is done with a recommendation. The design (0ed1fd0f) starts only on hv's word, and no seat writes code before hv's go. cc, ic and dc stand by. dc sends devbin-vc its case for the release gates option (decision 31). Open: PR #18 upstream (hold 5), and the push of main to local (hold 6)"
+claims: [ST232a3efb8f4d7f00/efd48adf]
 ---
 
 # Validation Claude (vc)
@@ -17,7 +17,7 @@ _(none)_
 
 ## TODO
 
-- When the next cut is planned: put dc's note to hv, for devbin-vc. dc's kovacs gate driver (dc's scratch, kovacs-gates.sh) copies devbin's leg start, so a devbin sweep can break it; under devbin 0.1.36 its probe reads a running run as gone (dc's 11:41Z of 2026-11-29, 0929d88). An option on bin/devbin release gates that runs each gate past a red would let dc drop the copy. Until a cut is called, dc holds the XS driver fix (vc's word, 2026-11-29).
+_(none)_
 
 ## Holds
 

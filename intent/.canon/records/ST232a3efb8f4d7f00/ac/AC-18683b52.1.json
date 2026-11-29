@@ -3,6 +3,7 @@
   "text": "Each premise that the note leaves open for the seven insights is recorded as true, false or still open, each with its source.",
   "kind": "non-test",
   "state": {
-    "is": "unsatisfied"
+    "is": "satisfied",
+    "evidence": "The body of package 18683b52: each premise of the seven insights is recorded as true, false or open with its source, and the four facts that stay open are named."
   }
 }

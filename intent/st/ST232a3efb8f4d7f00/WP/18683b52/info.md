@@ -2,7 +2,7 @@
 wp_id: WP-1868
 title: Premises from outside: FleetLayer's pages and Claude Code's facts
 scope: S
-status: WIP
+status: Done
 ---
 
 # WP-1868: Premises from outside: FleetLayer's pages and Claude Code's facts
@@ -86,6 +86,22 @@ Insight 7, the rotator's coordinator: true as FleetLayer states it.
 - The rotator is a separate Claude Code mod, `ivokund/claude-account-rotator`. FleetLayer uses a fork for many sessions, `ndbroadbent/claude-account-rotator`, at 0.7.7 or later.
 - The coordinator is one process for each user. It listens on a Unix socket, `~/.claude/account-rotator/coordinator.sock`, with `GET /state` as a long poll and `POST /readings`. So a program that serves it stays up.
 - FleetLayer's guide names the fork for many sessions on one machine.
+
+### Facts settled after the seats' reviews
+
+cc's review named eight outside facts. vc settled four from Claude Code 2.1.332's own code and from FleetLayer's pages. Four stay open.
+
+- Claude Code warns by itself before a login ends. It has a notice, `oauth-expiry`, that says "Your login expires in N days" with the hint "run /login to renew". It counts the days from the stored `refreshTokenExpiresAt`, inside a period before the end. A session shows it for the login that the session reads. In shared mode that is the seated login. No session reads a parked login, so nothing warns for one.
+- The split of a long login is true. When a document is longer than the limit of `security -i`, Claude Code moves sections of it into a second item and keeps a pointer in the first. It writes both with `add-generic-password -U`. It refuses the write when the sections that must stay are still too long. Which sections must stay: open, for the design.
+- `CLAUDE_CODE_OAUTH_TOKEN` is used before the stored login. FleetLayer's guide says to unset it and `ANTHROPIC_API_KEY`, because each one overrides the stored login.
+- A setup token's work counts in its account's windows. FleetLayer's page says that sessions on a setup token report the five-hour and seven-day figures of their account.
+
+Still open:
+
+1. What `refresh_token_expires_in` holds at a refresh: the sign-in's remaining time, or a new full length. Only a real refresh shows it.
+2. Whether hv's stored logins hold `refreshTokenExpiresAt`, and what date each one gives. Only hv reads a real Keychain item.
+3. Whether hv signed engineering00 or engineering02 in again after 2026-10-27. If not, those logins are older than 30 days and still renew, which an end at 30 days does not allow.
+4. How `claude auth logout` removes a login, and claude-swap's own field names. No verdict rests on either.
 
 ## Acceptance
 

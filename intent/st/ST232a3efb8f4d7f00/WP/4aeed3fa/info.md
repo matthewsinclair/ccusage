@@ -2,7 +2,7 @@
 wp_id: WP-4aee
 title: Review of the model's side: logins, Keychain writes and usage sources
 scope: S
-status: WIP
+status: Done
 ---
 
 # WP-4aee: Review of the model's side: logins, Keychain writes and usage sources
