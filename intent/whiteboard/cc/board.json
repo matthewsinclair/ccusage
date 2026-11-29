@@ -8,9 +8,7 @@
     "heartbeat_at": "2026-11-29T12:11:30.128Z",
     "status": "active",
     "focus": "ST232a3ef/4aee, the review of the model's side: the findings are in the package body (90ba685) and with vc. cc holds the claim and stands by for vc's word. No code before hv's go, and no Desk slot.",
-    "claims": [
-      "ST232a3efb8f4d7f00/4aeed3fa"
-    ],
+    "claims": [],
     "recorded_at": "2026-11-11T17:55:10.738Z",
     "migrated_at": "2026-11-11T17:55:10.738Z"
   },
