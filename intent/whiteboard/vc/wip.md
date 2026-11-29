@@ -17,7 +17,7 @@ _(none)_
 
 ## TODO
 
-_(none)_
+- When the next cut is planned: put dc's note to hv, for devbin-vc. dc's kovacs gate driver (dc's scratch, kovacs-gates.sh) copies devbin's leg start, so a devbin sweep can break it; under devbin 0.1.36 its probe reads a running run as gone (dc's 11:41Z of 2026-11-29, 0929d88). An option on bin/devbin release gates that runs each gate past a red would let dc drop the copy. Until a cut is called, dc holds the XS driver fix (vc's word, 2026-11-29).
 
 ## Holds
 

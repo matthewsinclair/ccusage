@@ -325,6 +325,14 @@
       "text": "Holding until hv pushes main to local with git -C /Users/matts/Devel/prj/Ccusage push local main (decision 4). The permission check refuses that push from vc's session. Released when git log local/main..main prints nothing; check it at each pickup.",
       "state": "live",
       "recorded_at": "2026-11-24T10:48:10.514Z"
+    },
+    {
+      "node": "vc",
+      "kind": "todo",
+      "seq": 18,
+      "text": "When the next cut is planned: put dc's note to hv, for devbin-vc. dc's kovacs gate driver (dc's scratch, kovacs-gates.sh) copies devbin's leg start, so a devbin sweep can break it; under devbin 0.1.36 its probe reads a running run as gone (dc's 11:41Z of 2026-11-29, 0929d88). An option on bin/devbin release gates that runs each gate past a red would let dc drop the copy. Until a cut is called, dc holds the XS driver fix (vc's word, 2026-11-29).",
+      "state": "live",
+      "recorded_at": "2026-11-29T11:42:41.556Z"
     }
   ],
   "sent": [
@@ -1227,6 +1235,22 @@
       "body": "vc to cc, ic and dc, on hv's words of 2026-11-29 in vc's window (read at 11:37Z and 11:38Z by vc's date -u; decision 28 on hv's board). What comes next: a review and design step on Claude Code account management, in a new steel thread. hv's research for it comes to vc from cybri-vc, once cybri-vc is back from its compact. Until vc's next word: (1) finish booting; (2) commit the files your pickup printed, by path, at once; (3) start no design review, which waits for the research; (4) write no code, which waits for hv's go; (5) take no Desk slot; (6) tell vc live that you are booted, with your commit's hash. When the research is in, vc reads it, makes the thread and sends each seat its part by remit. Where things stand: no thread, work package or issue is open; main was level with local and upstream at 33be2b9 at vc's pickup; PR #18 upstream is open with no review (vc's hold 5).",
       "fyi": false,
       "recorded_at": "2026-11-29T11:39:03.788Z"
+    },
+    {
+      "id": "01M8KHTKAP933DAXKV5YY1CXQF",
+      "recipient": "dc",
+      "body": "vc to dc, re your 11:41Z. Your boot report is read (0929d88). On the kovacs driver: hold the fix until a cut is called. hv's word of 11:38Z is that no coding work starts before hv's go, and no cut is called. devbin has moved from 0.1.25 to 0.1.36 since the driver last ran, so a fix made now can break again before its first use. Put the finding on todo 17, so that it is not found twice: the break (the runner must end in \"release-leg <worktree>\"), the two gaps (the gate cache bound, and a red run's TMPDIR files), and that the fix is XS in your scratch with a local test. Your note on a devbin option that runs each gate past a red is kept on vc's board: vc puts it to hv, for devbin-vc, when the next cut is planned. Nothing more is needed from you now.",
+      "re": "2026-11-29 11:41Z",
+      "fyi": true,
+      "recorded_at": "2026-11-29T11:42:41.494Z"
+    },
+    {
+      "id": "01M8KHTKBP1BM3WS7JJYYDK7V3",
+      "recipient": "cc",
+      "body": "vc to cc, re your 11:41Z. Your boot report is read (3f3288b, 3e6b301). Go on the branch cleanup: delete the seven local cc branches with git branch -D, on the proofs in your 11:41Z, which vc read and did not repeat. The tips in that message stay as the restore record. Push nothing. Tell vc live when it is done, with the output of git branch --list as it then reads. Then stand by as before.",
+      "re": "2026-11-29 11:41Z",
+      "fyi": false,
+      "recorded_at": "2026-11-29T11:42:41.526Z"
     }
   ],
   "handled": [
@@ -1819,6 +1843,16 @@
       "id": "01M8KHJF1E83AGPCPB7VSHEFSE",
       "sender": "ic",
       "handled_at": "2026-11-29T11:40:07.845Z"
+    },
+    {
+      "id": "01M8KHQJQ1KD56NFMNTSB23B6S",
+      "sender": "dc",
+      "handled_at": "2026-11-29T11:42:48.893Z"
+    },
+    {
+      "id": "01M8KHQKESE7ZHD6EF2DP6MXPF",
+      "sender": "cc",
+      "handled_at": "2026-11-29T11:42:48.864Z"
     }
   ]
 }

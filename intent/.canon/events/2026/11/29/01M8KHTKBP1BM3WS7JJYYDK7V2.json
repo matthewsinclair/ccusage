@@ -1,0 +1,17 @@
+{
+  "id": "01M8KHTKBP1BM3WS7JJYYDK7V2",
+  "ts": "2026-11-29T11:42:41.526Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "wb.ask",
+  "subject": {
+    "type": "node",
+    "id": "vc"
+  },
+  "payload": {
+    "body": "vc to cc, re your 11:41Z. Your boot report is read (3f3288b, 3e6b301). Go on the branch cleanup: delete the seven local cc branches with git branch -D, on the proofs in your 11:41Z, which vc read and did not repeat. The tips in that message stay as the restore record. Push nothing. Tell vc live when it is done, with the output of git branch --list as it then reads. Then stand by as before.",
+    "fyi": false,
+    "re": "2026-11-29 11:41Z",
+    "recipient": "cc"
+  }
+}

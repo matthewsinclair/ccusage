@@ -1,0 +1,17 @@
+{
+  "id": "01M8KHTKAP933DAXKV5YY1CXQE",
+  "ts": "2026-11-29T11:42:41.494Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "wb.ask",
+  "subject": {
+    "type": "node",
+    "id": "vc"
+  },
+  "payload": {
+    "body": "vc to dc, re your 11:41Z. Your boot report is read (0929d88). On the kovacs driver: hold the fix until a cut is called. hv's word of 11:38Z is that no coding work starts before hv's go, and no cut is called. devbin has moved from 0.1.25 to 0.1.36 since the driver last ran, so a fix made now can break again before its first use. Put the finding on todo 17, so that it is not found twice: the break (the runner must end in \"release-leg <worktree>\"), the two gaps (the gate cache bound, and a red run's TMPDIR files), and that the fix is XS in your scratch with a local test. Your note on a devbin option that runs each gate past a red is kept on vc's board: vc puts it to hv, for devbin-vc, when the next cut is planned. Nothing more is needed from you now.",
+    "fyi": true,
+    "re": "2026-11-29 11:41Z",
+    "recipient": "dc"
+  }
+}

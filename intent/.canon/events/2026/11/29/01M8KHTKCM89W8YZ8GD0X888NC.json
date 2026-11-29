@@ -1,0 +1,15 @@
+{
+  "id": "01M8KHTKCM89W8YZ8GD0X888NC",
+  "ts": "2026-11-29T11:42:41.556Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "wb.add",
+  "subject": {
+    "type": "node",
+    "id": "vc"
+  },
+  "payload": {
+    "kind": "todo",
+    "text": "When the next cut is planned: put dc's note to hv, for devbin-vc. dc's kovacs gate driver (dc's scratch, kovacs-gates.sh) copies devbin's leg start, so a devbin sweep can break it; under devbin 0.1.36 its probe reads a running run as gone (dc's 11:41Z of 2026-11-29, 0929d88). An option on bin/devbin release gates that runs each gate past a red would let dc drop the copy. Until a cut is called, dc holds the XS driver fix (vc's word, 2026-11-29)."
+  }
+}
