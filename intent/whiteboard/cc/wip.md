@@ -3,8 +3,8 @@ node: cc
 name: Control Claude
 role: control
 session_id: d7341abe-3bf4-423a-b4e0-35734e75ef36
-heartbeat_at: 2026-11-29 12:26Z
-status: active
+heartbeat_at: 2026-11-29 12:32Z
+status: paused
 focus: "Holding on hv's word (decision 32): ST232a3ef is cancelled, asked and answered: not building. No thread or issue is open. cc holds until hv's next word, with no claims, no worktree and no code."
 claims: []
 ---
