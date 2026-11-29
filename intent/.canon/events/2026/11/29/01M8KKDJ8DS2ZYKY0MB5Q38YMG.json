@@ -1,0 +1,14 @@
+{
+  "id": "01M8KKDJ8DS2ZYKY0MB5Q38YMG",
+  "ts": "2026-11-29T12:10:31.565Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "ac.satisfy",
+  "subject": {
+    "type": "ac",
+    "id": "ST232a3efb8f4d7f00/AC-e2442789.1"
+  },
+  "payload": {
+    "evidence": "The body of package e2442789 at bc38a74: ic's findings check each Today line of insights 1, 3, 4, 5, 6 and 7 against the code, with files and lines, and give the shape of each change. vc read it against the brief."
+  }
+}

@@ -2,7 +2,7 @@
 wp_id: WP-e244
 title: Review of the interfaces: the account list, session readings and the rotator
 scope: S
-status: WIP
+status: Done
 ---
 
 # WP-e244: Review of the interfaces: the account list, session readings and the rotator
