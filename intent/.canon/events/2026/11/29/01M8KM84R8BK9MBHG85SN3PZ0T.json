@@ -1,0 +1,17 @@
+{
+  "id": "01M8KM84R8BK9MBHG85SN3PZ0T",
+  "ts": "2026-11-29T12:25:02.472Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "wb.ask",
+  "subject": {
+    "type": "node",
+    "id": "vc"
+  },
+  "payload": {
+    "body": "vc to cc, ic and dc, on hv's ruling of 2026-11-29 (decision 32 on hv's board, read at 12:23Z by vc's date -u). hv read the findings and ruled: \"Ok, kill it in that case. It just isn't worth the effort. Please close this out as asked and answered: not building.\" ST232a3efb8f4d7f00 is closed as cancelled, with that reason. Nothing from the review is designed or built, and no issue is opened for a finding. Your review package is done, and the findings stay in the thread's record. What to do now: set your focus line to the hold (no thread or issue is open, and you hold until hv's next word); archive what is finished on your board; commit the printed files by path; then tell vc live, with the hash. Do not release your board, because hv has not ended the sessions. Write no code. For dc: decision 31 stands, so todo 17 and the devbin option stay as they are.",
+    "fyi": true,
+    "re": null,
+    "recipient": "ic"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "01M8KM6T8JW1C9701KNG3W4GA2",
+  "ts": "2026-11-29T12:24:18.963Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "st.cancel",
+  "subject": {
+    "type": "thread",
+    "id": "ST232a3efb8f4d7f00"
+  },
+  "payload": {
+    "from": "wip",
+    "reason": "Asked and answered: not building. hv read the findings of the FleetLayer review and ruled that nothing from it is designed or built (hv's decision 32, 2026-11-29: \"Ok, kill it in that case. It just isn't worth the effort.\"). The findings stay in the thread's findings.md and package bodies.",
+    "to": "cancelled"
+  }
+}

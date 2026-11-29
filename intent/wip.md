@@ -1,5 +1,5 @@
 ---
-verblock: "2026-11-29T12:15:54Z:v0.52: vc - ST232a3ef: the review is done, the findings are with hv"
+verblock: "2026-11-29T12:24:32Z:v0.53: vc - ST232a3ef closed on hv's word (32): not building"
 ---
 
 # Work In Progress
@@ -8,18 +8,15 @@ DOING and TODO only; finished work lives in its commit, its closed issue or its 
 
 ## Current Focus
 
-**ST232a3efb8f4d7f00: account management, what Ccusage takes from FleetLayer (hv's decisions 28 to 30, 2026-11-29)**
+**No thread or issue open: every seat holds until hv's next word (hv's decision 32 closed ST232a3efb8f4d7f00 on 2026-11-29: asked and answered, not building)**
 
-- Step 1, the review, is done. The findings of cc, ic, dc and vc are in the bodies of packages 4aeed3fa, e2442789, fa1b56e3 and 18683b52.
-- Step 2: the findings are with hv, in the thread's `findings.md` (efd48adf). hv reviews them before anything is done with a recommendation. Three things wait for hv's answer there: whether engineering00 or engineering02 was signed in again after 2026-10-27, the end that each stored login holds, and which findings go on to design.
-- Step 3, the design (0ed1fd0f), starts only on hv's word. No seat writes code before hv's go.
-- Ccusage does not replicate what Intent already does. intentd reads the same usage endpoint as Ccusage, and `intent estate statusline` keeps the sessions' readings.
+- The FleetLayer review is closed. Nothing from it is designed or built, and no issue is open for a finding. Its findings stay in the thread's record: `intent st hydrate ST232a3efb8f4d7f00` writes `findings.md` back to disk.
 - The next release waits for hv's word to cut. Before it, dc runs the kovacs gates at its final code tip (dc's todo 17). devbin builds an option for `bin/devbin release gates` in its next release (hv's decision 31), so that cut uses devbin's own leg start if that release is out. dc's XS fix to its scratch driver is the fallback.
 - From devbin-vc, for that cut: devbin 0.1.25 renders a formula's install as `cp_r`. From 0.1.26, the release gates empty their build cache before a run when it holds more than `release.gate_cache.max` (12G unless the project declares another). If one Ccusage build is larger, the project declares a larger size, or every gate run builds cold.
 
 ## Active Steel Threads
 
-ST232a3efb8f4d7f00 is open. `intent outstanding` shows its packages.
+None open. `intent outstanding` shows what is.
 
 ## Holds
 

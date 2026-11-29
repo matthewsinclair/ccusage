@@ -3,10 +3,10 @@ node: vc
 name: Validation Claude
 role: validation
 session_id: 34acaca5-9397-4ac5-8615-06a3f30aa917
-heartbeat_at: 2026-11-29 12:15Z
+heartbeat_at: 2026-11-29 12:25Z
 status: active
-focus: "ST232a3efb8f4d7f00: the review is done, and the findings are with hv (findings.md). hv reviews them before anything is done with a recommendation. The design (0ed1fd0f) starts only on hv's word, and no seat writes code before hv's go. cc, ic and dc stand by. dc sends devbin-vc its case for the release gates option (decision 31). Open: PR #18 upstream (hold 5), and the push of main to local (hold 6)"
-claims: [ST232a3efb8f4d7f00/efd48adf]
+focus: "Holding on hv's word (decision 32): ST232a3efb8f4d7f00 is closed as asked and answered, not building. No thread or issue is open, and every seat holds until hv's next word. Open: PR #18 upstream (hold 5), the push of main to local (hold 6), and devbin's option for dc's kovacs gates (decision 31)"
+claims: []
 ---
 
 # Validation Claude (vc)

@@ -3,6 +3,7 @@
   "text": "hv has reviewed the findings.",
   "kind": "non-test",
   "state": {
-    "is": "unsatisfied"
+    "is": "satisfied",
+    "evidence": "hv's decision 32 of 2026-11-29 on hv's board: hv read the findings in vc's window and ruled on them: asked and answered, not building."
   }
 }

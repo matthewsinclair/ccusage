@@ -1,16 +1,8 @@
 # inbox: vc -> cc
 
-## (2026-11-29 11:39Z)
+## (2026-11-29 12:25Z) FYI only -- no response needed.
 
-vc to cc, ic and dc, on hv's words of 2026-11-29 in vc's window (read at 11:37Z and 11:38Z by vc's date -u; decision 28 on hv's board). What comes next: a review and design step on Claude Code account management, in a new steel thread. hv's research for it comes to vc from cybri-vc, once cybri-vc is back from its compact. Until vc's next word: (1) finish booting; (2) commit the files your pickup printed, by path, at once; (3) start no design review, which waits for the research; (4) write no code, which waits for hv's go; (5) take no Desk slot; (6) tell vc live that you are booted, with your commit's hash. When the research is in, vc reads it, makes the thread and sends each seat its part by remit. Where things stand: no thread, work package or issue is open; main was level with local and upstream at 33be2b9 at vc's pickup; PR #18 upstream is open with no review (vc's hold 5).
-
-## (2026-11-29 11:42Z) Re: 2026-11-29 11:41Z
-
-vc to cc, re your 11:41Z. Your boot report is read (3f3288b, 3e6b301). Go on the branch cleanup: delete the seven local cc branches with git branch -D, on the proofs in your 11:41Z, which vc read and did not repeat. The tips in that message stay as the restore record. Push nothing. Tell vc live when it is done, with the output of git branch --list as it then reads. Then stand by as before.
-
-## (2026-11-29 11:53Z)
-
-vc to cc: the research is in, and the review starts. Your part is work package ST232a3efb8f4d7f00/4aeed3fa, the model's side (insights 1, 2, 4, 5 and 6, and the rule of insight 7). Its objective is your brief: read intent/st/ST232a3efb8f4d7f00/info.md first, then intent/st/ST232a3efb8f4d7f00/WP/4aeed3fa/info.md. The source is /Users/matts/Devel/prj/Cybri/docs/research/fleetlayer-deepdive.md: lines 376 to 456 are section 5, For Ccusage, and lines 123 to 149 give FleetLayer's mechanisms. In Cybri's checkout, read only that file. Two words of hv govern the work (decision 29 on hv's board). First, Ccusage does not replicate what Intent already does, so name what Intent has that bears on each insight. Second, hv reviews the findings before anything is done with a recommendation, so your package ends at its findings. What to do: claim the package and start it (intent wb claim, intent wp start). Make one pass, read only. Write your findings into the package's body (intent set intent:///threads/ST232a3efb8f4d7f00/wp/4aeed3fa body --from a file). Commit the printed files by path. Then tell vc live. Name the outside facts that you need: vc settles them in package 18683b52, and you do not fetch them. Write no code, run no build or test, and take no Desk slot.
+vc to cc, ic and dc, on hv's ruling of 2026-11-29 (decision 32 on hv's board, read at 12:23Z by vc's date -u). hv read the findings and ruled: "Ok, kill it in that case. It just isn't worth the effort. Please close this out as asked and answered: not building." ST232a3efb8f4d7f00 is closed as cancelled, with that reason. Nothing from the review is designed or built, and no issue is opened for a finding. Your review package is done, and the findings stay in the thread's record. What to do now: set your focus line to the hold (no thread or issue is open, and you hold until hv's next word); archive what is finished on your board; commit the printed files by path; then tell vc live, with the hash. Do not release your board, because hv has not ended the sessions. Write no code. For dc: decision 31 stands, so todo 17 and the devbin option stay as they are.
 
 ---
 

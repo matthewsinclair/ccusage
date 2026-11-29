@@ -1,0 +1,14 @@
+{
+  "id": "01M8KM6G9D25B61N606A7CH3EW",
+  "ts": "2026-11-29T12:24:08.750Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "ac.withdraw",
+  "subject": {
+    "type": "ac",
+    "id": "ST232a3efb8f4d7f00/AC-0ed1fd0f.2"
+  },
+  "payload": {
+    "reason": "Not building: hv ruled that nothing from the FleetLayer review is designed or built (hv's decision 32, 2026-11-29)."
+  }
+}

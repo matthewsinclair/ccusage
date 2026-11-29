@@ -3,6 +3,8 @@
   "text": "hv has ruled on each verdict of the design.",
   "kind": "non-test",
   "state": {
-    "is": "unsatisfied"
+    "is": "withdrawn",
+    "reason": "Not building: hv ruled that nothing from the FleetLayer review is designed or built (hv's decision 32, 2026-11-29).",
+    "by": "hv"
   }
 }

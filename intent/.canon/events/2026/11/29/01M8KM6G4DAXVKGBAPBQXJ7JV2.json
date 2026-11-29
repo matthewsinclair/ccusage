@@ -1,0 +1,15 @@
+{
+  "id": "01M8KM6G4DAXVKGBAPBQXJ7JV2",
+  "ts": "2026-11-29T12:24:08.589Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "wb.decide",
+  "subject": {
+    "type": "node",
+    "id": "hv"
+  },
+  "payload": {
+    "kind": "decision",
+    "text": "hv's ruling of 2026-11-29, given to vc in the live channel (vc's window, read at 12:23Z by vc's date -u), in hv's wording, recorded by vc as mediator, after hv read vc's findings on ST232a3efb8f4d7f00: \"Ok, kill it in that case. It just isn't worth the effort. Please close this out as asked and answered: not building. Then close anything that can be closed and then let devbin-vc know when it's done.\" vc's reading: nothing from the FleetLayer review is designed or built, in Ccusage or as a request to Intent, and the three questions that the findings put to hv are spent. The thread closes as cancelled, with the reason \"asked and answered: not building\". Its review and findings packages are done, and its design package and that package's two criteria are withdrawn. The findings stay on the record in the thread, and no issue is opened for one. Decision 31, the devbin option for dc's kovacs gates, is a separate matter and stands. vc's acts the same hour: the thread closed, vc's claim dropped, cc, ic and dc told to hold, intent/wip.md and vc's focus line brought to the hold, and devbin-vc told."
+  }
+}

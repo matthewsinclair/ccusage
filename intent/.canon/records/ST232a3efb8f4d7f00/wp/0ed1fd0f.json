@@ -3,7 +3,8 @@
   "origin": "01M8KJ48JMVF4R6E9ZVSW3HRRP",
   "title": "Design for hv's review: a verdict, a change and a size for each insight",
   "scope": "S",
-  "status": "not-started",
+  "status": "cancelled",
+  "status_reason": "Not building: hv ruled that nothing from the FleetLayer review is designed or built (hv's decision 32, 2026-11-29).",
   "objective": "Give hv the design. The seat is vc.\n\nThis package starts only on hv's word, after hv has reviewed the findings (hv's decision 29). Until then, no seat designs or builds from a recommendation.\n\nFor what hv wants taken, write the thread's `design.md`:\n\n- For each change: a verdict (take, defer or drop), the change, the project that does it, its size, its seat and its acceptance.\n- One release for everything that hv rules in, with the order of the build packages.\n\nThen put the design to hv. After hv's ruling, write one build package for each change that hv takes. No seat builds before hv's go.",
   "body": "",
   "preamble": ""
