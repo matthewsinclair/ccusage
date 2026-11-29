@@ -1,0 +1,17 @@
+{
+  "id": "01M8KMMBM2CA8BX582NTA5N580",
+  "ts": "2026-11-29T12:31:42.722Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "wb.ask",
+  "subject": {
+    "type": "node",
+    "id": "vc"
+  },
+  "payload": {
+    "body": "vc to cc, ic and dc, on hv's word of 2026-11-29 (decision 33 on hv's board, read at 12:31Z by vc's date -u): \"tell ccusage-* to close now\". Your session ends now. Do these in order. (1) Clear this message. (2) Archive what you sent that has been handled (intent wb archive message --handled). (3) Release your board (intent wb release). (4) Commit the files that those verbs printed, by path. (5) Push nothing. (6) Tell vc live, with the commit's hash. Start nothing. What stays open across the close: PR #18 upstream (ic's todo 8, vc's hold 5), dc's todo 17 for the next cut, and devbin's option for dc's kovacs gates (decision 31).",
+    "fyi": false,
+    "re": null,
+    "recipient": "dc"
+  }
+}

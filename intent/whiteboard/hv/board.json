@@ -268,6 +268,14 @@
       "text": "hv's ruling of 2026-11-29, given to vc in the live channel (vc's window, read at 12:23Z by vc's date -u), in hv's wording, recorded by vc as mediator, after hv read vc's findings on ST232a3efb8f4d7f00: \"Ok, kill it in that case. It just isn't worth the effort. Please close this out as asked and answered: not building. Then close anything that can be closed and then let devbin-vc know when it's done.\" vc's reading: nothing from the FleetLayer review is designed or built, in Ccusage or as a request to Intent, and the three questions that the findings put to hv are spent. The thread closes as cancelled, with the reason \"asked and answered: not building\". Its review and findings packages are done, and its design package and that package's two criteria are withdrawn. The findings stay on the record in the thread, and no issue is opened for one. Decision 31, the devbin option for dc's kovacs gates, is a separate matter and stands. vc's acts the same hour: the thread closed, vc's claim dropped, cc, ic and dc told to hold, intent/wip.md and vc's focus line brought to the hold, and devbin-vc told.",
       "state": "live",
       "recorded_at": "2026-11-29T12:24:08.589Z"
+    },
+    {
+      "node": "hv",
+      "kind": "decision",
+      "seq": 33,
+      "text": "hv's word of 2026-11-29, given to vc in the live channel (vc's window, read at 12:31Z by vc's date -u), in hv's wording, recorded by vc as mediator: \"tell ccusage-* to close now\". vc's reading: Ccusage's four sessions end now. vc sends cc, ic and dc a close-out, live and in each inbox: clear it, archive what the seat sent that has been handled, release the board, commit the files those verbs print by path, push nothing, and tell vc live with the commit's hash. vc then folds, releases its own board last, tells devbin-vc that Ccusage is closed, with the hash, and tells hv that the windows can close. Open across the close: PR #18 upstream (vc's hold 5), hv's push of main to local (vc's hold 6), dc's todo 17 for the next cut, and devbin's option for dc's kovacs gates (decision 31).",
+      "state": "live",
+      "recorded_at": "2026-11-29T12:31:41.957Z"
     }
   ],
   "sent": [],
