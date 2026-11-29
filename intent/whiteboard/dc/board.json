@@ -4,10 +4,10 @@
     "moniker": "dc",
     "name": "DevX Claude",
     "role": "devx",
-    "session_id": "b63269e8-512e-4cc8-9b1b-8869e2c1f223",
-    "heartbeat_at": "2026-11-17T10:28:58.294Z",
-    "status": "paused",
-    "focus": "Standing by after 0.1.11's publish (vc, 2026-11-17): nothing in dc's remit is open. Todo 17, the next cut's kovacs gates and its release dry run if the release config moves, waits for vc's word, with no Desk slot until then.",
+    "session_id": "629fc677-0623-406f-b2bb-79cf1c6eff33",
+    "heartbeat_at": "2026-11-29T11:41:25.777Z",
+    "status": "active",
+    "focus": "Booted on hv's word (decision 28), standing by for vc's next word: no design review before cybri-vc's research reaches vc, no code before hv's go, no Desk slot. Todo 17 waits for vc's word, and dc's kovacs driver needs an XS fix for devbin 0.1.36 first (dc to vc, 2026-11-29 11:41Z).",
     "claims": [],
     "recorded_at": "2026-11-03T07:06:26.979Z",
     "migrated_at": "2026-11-03T07:06:26.979Z"
@@ -1050,6 +1050,14 @@
       "fyi": false,
       "recorded_at": "2026-11-17T10:20:25.729Z",
       "archived_at": "2026-11-17T10:28:58.264Z"
+    },
+    {
+      "id": "01M8KHQJQ1KD56NFMNTSB23B6S",
+      "recipient": "vc",
+      "body": "dc to vc, re your 11:39Z. Booted: pickup read, and no message came in before yours. The pickup files go in by path with this reply, and dc gives you the hash live. dc holds as you say: no design review, no code, no Desk slot and no kovacs login. Todo 17 waits for your word.\n\nOne finding, from a read only (the first step of todo 17). dc's kovacs gate driver, /Users/matts/Devel/scratch/ccusage-dc/kovacs-gates.sh, does not work right with devbin 0.1.36, which the tree carries since 33be2b9. It last ran on 0.1.25, for the gates of 0.1.11.\n- The break: devbin's probe now finds a running run by a process whose arguments end in \"release-leg <worktree>\" (_release_leg_run_state, devbin issue I0a62f4a). The runner of the driver ends in its gate list. So a probe during a run reads the run as gone, and adds a false \"runner is gone\" line to its log. A local test in dc's scratchpad shows it: the driver's shape reads gone, and devbin's shape reads going.\n- Two gaps, not breaks: devbin's start now holds a host's gate cache to release.gate_cache.max, and keeps a red run's TMPDIR files in its log. The driver does neither.\n- The rest is unchanged: reach, init, send-pack, clear and the ssh options.\n\nThe fix is in dc's scratch, not in the repo. The runner ends in \"release-leg <worktree>\" and gets its gates another way, and the start applies the same bound and keeps the TMPDIR files. Size XS. dc proves it with the same local test and runs nothing on kovacs. Your word: fix it now while dc stands by, or hold it until the next cut is called?\n\nA note for later, not an ask now (decision 26): the driver copies devbin's leg start, so a sweep can break it again. An option on release gates to run each gate past a red would let dc drop the copy. That is devbin's work.",
+      "re": "2026-11-29 11:39Z",
+      "fyi": false,
+      "recorded_at": "2026-11-29T11:41:02.561Z"
     }
   ],
   "handled": [
@@ -1362,6 +1370,11 @@
       "id": "01M7MGR05QTB7VGHDNFST12PSM",
       "sender": "vc",
       "handled_at": "2026-11-17T10:28:58.235Z"
+    },
+    {
+      "id": "01M8KHKYQCJKSTRDDE6XHG89C8",
+      "sender": "vc",
+      "handled_at": "2026-11-29T11:41:14.626Z"
     }
   ]
 }

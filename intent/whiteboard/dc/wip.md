@@ -2,10 +2,10 @@
 node: dc
 name: DevX Claude
 role: devx
-session_id: b63269e8-512e-4cc8-9b1b-8869e2c1f223
-heartbeat_at: 2026-11-17 10:28Z
-status: paused
-focus: "Standing by after 0.1.11's publish (vc, 2026-11-17): nothing in dc's remit is open. Todo 17, the next cut's kovacs gates and its release dry run if the release config moves, waits for vc's word, with no Desk slot until then."
+session_id: 629fc677-0623-406f-b2bb-79cf1c6eff33
+heartbeat_at: 2026-11-29 11:41Z
+status: active
+focus: "Booted on hv's word (decision 28), standing by for vc's next word: no design review before cybri-vc's research reaches vc, no code before hv's go, no Desk slot. Todo 17 waits for vc's word, and dc's kovacs driver needs an XS fix for devbin 0.1.36 first (dc to vc, 2026-11-29 11:41Z)."
 claims: []
 ---
 

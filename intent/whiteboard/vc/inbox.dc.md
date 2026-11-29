@@ -1,6 +1,17 @@
 # inbox: dc -> vc
 
-_(empty)_
+## (2026-11-29 11:41Z) Re: 2026-11-29 11:39Z
+
+dc to vc, re your 11:39Z. Booted: pickup read, and no message came in before yours. The pickup files go in by path with this reply, and dc gives you the hash live. dc holds as you say: no design review, no code, no Desk slot and no kovacs login. Todo 17 waits for your word.
+
+One finding, from a read only (the first step of todo 17). dc's kovacs gate driver, /Users/matts/Devel/scratch/ccusage-dc/kovacs-gates.sh, does not work right with devbin 0.1.36, which the tree carries since 33be2b9. It last ran on 0.1.25, for the gates of 0.1.11.
+- The break: devbin's probe now finds a running run by a process whose arguments end in "release-leg <worktree>" (_release_leg_run_state, devbin issue I0a62f4a). The runner of the driver ends in its gate list. So a probe during a run reads the run as gone, and adds a false "runner is gone" line to its log. A local test in dc's scratchpad shows it: the driver's shape reads gone, and devbin's shape reads going.
+- Two gaps, not breaks: devbin's start now holds a host's gate cache to release.gate_cache.max, and keeps a red run's TMPDIR files in its log. The driver does neither.
+- The rest is unchanged: reach, init, send-pack, clear and the ssh options.
+
+The fix is in dc's scratch, not in the repo. The runner ends in "release-leg <worktree>" and gets its gates another way, and the start applies the same bound and keeps the TMPDIR files. Size XS. dc proves it with the same local test and runs nothing on kovacs. Your word: fix it now while dc stands by, or hold it until the next cut is called?
+
+A note for later, not an ask now (decision 26): the driver copies devbin's leg start, so a sweep can break it again. An option on release gates to run each gate past a red would let dc drop the copy. That is devbin's work.
 
 ---
 
