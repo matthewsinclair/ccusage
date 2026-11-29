@@ -3,9 +3,9 @@ node: cc
 name: Control Claude
 role: control
 session_id: d7341abe-3bf4-423a-b4e0-35734e75ef36
-heartbeat_at: 2026-11-29 12:17Z
+heartbeat_at: 2026-11-29 12:26Z
 status: active
-focus: "Standing by on ST232a3ef: cc's review (4aee) is done and in vc's report to hv. hv reviews the findings before anything is done with them. No claims, no code before hv's go, and no Desk slot."
+focus: "Holding on hv's word (decision 32): ST232a3ef is cancelled, asked and answered: not building. No thread or issue is open. cc holds until hv's next word, with no claims, no worktree and no code."
 claims: []
 ---
 
