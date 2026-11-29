@@ -6,7 +6,7 @@ session_id: 1f069a15-b4f9-4932-8c69-cde0d66362f9
 heartbeat_at: 2026-11-29 11:40Z
 status: active
 focus: "Standing by on hv's decision 28: a review and design step on Claude Code account management comes next, in a new steel thread. ic starts no design review until vc sends ic its part by remit, after cybri-vc's research reaches vc. No code before hv's go, and no Desk slot. Open: todo 8, PR #18 upstream (vc's hold 5)."
-claims: []
+claims: [ST232a3efb8f4d7f00/e2442789]
 ---
 
 # Interface Claude (ic)

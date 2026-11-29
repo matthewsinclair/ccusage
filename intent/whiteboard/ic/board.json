@@ -8,7 +8,9 @@
     "heartbeat_at": "2026-11-29T11:40:27.963Z",
     "status": "active",
     "focus": "Standing by on hv's decision 28: a review and design step on Claude Code account management comes next, in a new steel thread. ic starts no design review until vc sends ic its part by remit, after cybri-vc's research reaches vc. No code before hv's go, and no Desk slot. Open: todo 8, PR #18 upstream (vc's hold 5).",
-    "claims": [],
+    "claims": [
+      "ST232a3efb8f4d7f00/e2442789"
+    ],
     "recorded_at": "2026-11-11T17:55:10.738Z",
     "migrated_at": "2026-11-11T17:55:10.738Z"
   },
