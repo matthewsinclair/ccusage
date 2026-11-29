@@ -3,10 +3,10 @@ node: ic
 name: Interface Claude
 role: interface
 session_id: 1f069a15-b4f9-4932-8c69-cde0d66362f9
-heartbeat_at: 2026-11-29 11:40Z
+heartbeat_at: 2026-11-29 12:10Z
 status: active
-focus: "Standing by on hv's decision 28: a review and design step on Claude Code account management comes next, in a new steel thread. ic starts no design review until vc sends ic its part by remit, after cybri-vc's research reaches vc. No code before hv's go, and no Desk slot. Open: todo 8, PR #18 upstream (vc's hold 5)."
-claims: [ST232a3efb8f4d7f00/e2442789]
+focus: "Standing by for hv's review of ST232a3ef's findings (decision 29). ic's review, e244, is done (vc's 01eafc8), and its claim is released. No code before hv's go, and no Desk slot (decision 28). Open: todo 8, PR #18 upstream (vc's hold 5)."
+claims: []
 ---
 
 # Interface Claude (ic)
