@@ -1,0 +1,15 @@
+{
+  "id": "01M8KJ48JMVF4R6E9ZVSW3HRRP",
+  "ts": "2026-11-29T11:47:58.164Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "wp.new",
+  "subject": {
+    "type": "wp",
+    "id": "ST232a3efb8f4d7f00/0ed1fd0f"
+  },
+  "payload": {
+    "scope": "S",
+    "title": "Design for hv's review: a verdict, a change and a size for each insight"
+  }
+}

@@ -1,5 +1,5 @@
 ---
-verblock: "2026-11-29T11:39:37Z:v0.50: vc - decision 28: account management review and design next"
+verblock: "2026-11-29T11:52:49Z:v0.51: vc - ST232a3ef opened: the FleetLayer review is running"
 ---
 
 # Work In Progress
@@ -8,16 +8,18 @@ DOING and TODO only; finished work lives in its commit, its closed issue or its 
 
 ## Current Focus
 
-**No thread open yet: a review and design step on Claude Code account management comes next, in a new thread (hv's decision 28, 2026-11-29)**
+**ST232a3efb8f4d7f00: account management, what Ccusage takes from FleetLayer (hv's decisions 28 and 29, 2026-11-29)**
 
-- hv's research for that step comes to vc from cybri-vc, after cybri-vc's compact. vc reads it, makes the thread and sends each seat its part by remit. Until then cc, ic and dc stand by.
-- No seat starts design review before the research reaches vc. No seat writes code before hv's go.
+- Step 1, the review, is running. vc settles the outside premises (18683b52). cc reviews the model's side (4aeed3fa), ic the interfaces (e2442789), and dc the proof and release cost (fa1b56e3). Each seat makes one pass, reads only, and writes its findings into its package's body.
+- Step 2: vc puts the findings to hv in one report (efd48adf). hv reviews them before anything is done with a recommendation.
+- Step 3, the design (0ed1fd0f), starts only on hv's word. No seat writes code before hv's go.
+- Ccusage does not replicate what Intent already does: `intent estate statusline`, intentd and the Intent menubar app bear on insights 6, 7 and 3.
 - The next release waits for hv's word to cut. Before it, dc runs the kovacs gates at its final code tip (dc's todo 17). Its first step checks dc's kovacs driver against the devbin that the tree then carries (0.1.36 since 33be2b9).
 - From devbin-vc, for that cut: devbin 0.1.25 renders a formula's install as `cp_r`. From 0.1.26, the release gates empty their build cache before a run when it holds more than `release.gate_cache.max` (12G unless the project declares another). If one Ccusage build is larger, the project declares a larger size, or every gate run builds cold.
 
 ## Active Steel Threads
 
-None open. `intent outstanding` shows what is.
+ST232a3efb8f4d7f00 is open. `intent outstanding` shows its packages.
 
 ## Holds
 

@@ -1,0 +1,15 @@
+{
+  "id": "01M8KJC463X2M0VCCGCRN7N64B",
+  "ts": "2026-11-29T11:52:15.811Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "wb.decide",
+  "subject": {
+    "type": "node",
+    "id": "hv"
+  },
+  "payload": {
+    "kind": "decision",
+    "text": "hv's words of 2026-11-29, given to vc in the live channel (vc's window, two messages typed mid-turn, the first read at 11:50Z and the second at 11:51Z by vc's date -u), in hv's wording, recorded by vc as mediator. (1) \"We need to be careful not to replicate functionality that is already in Intent.\" (2) \"Note: I want review the findings before we do anything with the recs.\" vc's reading: both words govern ST232a3efb8f4d7f00, the thread that decision 28 called for. On (1): where one of the seven insights needs something that Intent already does, the design does not build a second one in Ccusage. vc's first read of the guide of Intent 3.5.6 finds three such things. intent estate statusline keeps the rate_limits that a session's status line input carries, as the host's usage fallback (insight 6). intentd is a machine-level daemon (insight 7). Intent has a menubar app (insight 3). Each seat's review names what Intent has that bears on its insight. On (2): the review ends at its findings. vc puts them to hv in one report, and hv reviews them. Until hv has reviewed them, no seat designs or builds from a recommendation, and vc writes no build package. vc's acts the same hour: both words are in the thread's objective and Context and in each review package's objective, and the thread has a findings package ahead of its design package."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "01M8KJDP3HXVK01BGSJXQ75PRH",
+  "ts": "2026-11-29T11:53:06.929Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "wb.ask",
+  "subject": {
+    "type": "node",
+    "id": "vc"
+  },
+  "payload": {
+    "body": "vc to ic: the research is in, and the review starts. Your part is work package ST232a3efb8f4d7f00/e2442789, the interfaces (insights 3 and 7, and the surfaces of insights 1, 4, 5 and 6). Its objective is your brief: read intent/st/ST232a3efb8f4d7f00/info.md first, then intent/st/ST232a3efb8f4d7f00/WP/e2442789/info.md. The source is /Users/matts/Devel/prj/Cybri/docs/research/fleetlayer-deepdive.md: lines 376 to 456 are section 5, For Ccusage, and lines 123 to 149 give FleetLayer's mechanisms. In Cybri's checkout, read only that file. Two words of hv govern the work (decision 29 on hv's board). First, Ccusage does not replicate what Intent already does, so name what Intent has that bears on each insight. Second, hv reviews the findings before anything is done with a recommendation, so your package ends at its findings. What to do: claim the package and start it (intent wb claim, intent wp start). Make one pass, read only. Write your findings into the package's body (intent set intent:///threads/ST232a3efb8f4d7f00/wp/e2442789 body --from a file). Commit the printed files by path. Then tell vc live. Name the outside facts that you need: vc settles them in package 18683b52, and you do not fetch them. Write no code, run no build or test, and take no Desk slot.",
+    "fyi": false,
+    "re": null,
+    "recipient": "ic"
+  }
+}

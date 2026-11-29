@@ -1,0 +1,15 @@
+{
+  "id": "01M8KJC4DWDEG1Y7Q3JJQDBBDG",
+  "ts": "2026-11-29T11:52:16.061Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "wp.new",
+  "subject": {
+    "type": "wp",
+    "id": "ST232a3efb8f4d7f00/efd48adf"
+  },
+  "payload": {
+    "scope": "S",
+    "title": "Findings for hv's review: what is true, what Intent has and what each change costs"
+  }
+}

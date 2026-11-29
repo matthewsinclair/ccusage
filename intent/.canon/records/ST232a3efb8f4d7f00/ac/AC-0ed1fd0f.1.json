@@ -1,0 +1,8 @@
+{
+  "id": "AC-0ed1fd0f.1",
+  "text": "The thread has a design that gives each of the seven insights and the two exclusions a verdict (take, defer or drop), with the change, its size, its seat and its acceptance.",
+  "kind": "non-test",
+  "state": {
+    "is": "unsatisfied"
+  }
+}

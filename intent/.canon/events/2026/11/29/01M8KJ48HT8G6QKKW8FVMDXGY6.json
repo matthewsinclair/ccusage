@@ -1,0 +1,15 @@
+{
+  "id": "01M8KJ48HT8G6QKKW8FVMDXGY6",
+  "ts": "2026-11-29T11:47:58.138Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "wp.new",
+  "subject": {
+    "type": "wp",
+    "id": "ST232a3efb8f4d7f00/fa1b56e3"
+  },
+  "payload": {
+    "scope": "S",
+    "title": "Review of proof and release cost: tests, the Linux leg and installs"
+  }
+}

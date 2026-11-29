@@ -1,0 +1,10 @@
+{
+  "id": "18683b52",
+  "origin": "01M8KJ48F2T5K9HA8TF3VCZH5C",
+  "title": "Premises from outside: FleetLayer's pages and Claude Code's facts",
+  "scope": "S",
+  "status": "wip",
+  "objective": "Settle each fact outside Ccusage that the seven insights rest on. The seat is vc.\n\nThe note marks each of these premises \"not checked\" or \"not tested\":\n\n- Insight 1. A normal sign-in ends 30 days after it is made, however often Claude Code refreshes it.\n- Insight 3. The account-list format is claude-swap's, at schema version 1, and a menu bar app (CodexBar) reads it.\n- Insight 5. A setup token lasts a year, never refreshes, has only the inference scope, and cannot read usage. Two copies of one sign-in sign each other out at a refresh.\n- Insight 6. A session can read the five-hour and seven-day figures as it works, and can post them.\n- Insight 7. The account rotator's coordinator has an interface that a tool other than FleetLayer can serve.\n\nFor each premise, record true, false or still open, with its source. The sources are FleetLayer's two pages at v0.4.5 (the Claude accounts guide and the plugin's page), claude-swap, CodexBar and Claude Code's own documents.\n\nWrite the facts into this package's body. The seats read them there.\n\nAlso record what Intent already does that bears on an insight (hv's decision 29): `intent estate statusline`, `intentd`, the menubar app and the estate page. Say what each one holds today, and where its usage figures come from.",
+  "body": "",
+  "preamble": ""
+}

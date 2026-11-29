@@ -3,10 +3,10 @@ node: vc
 name: Validation Claude
 role: validation
 session_id: 34acaca5-9397-4ac5-8615-06a3f30aa917
-heartbeat_at: 2026-11-29 11:39Z
+heartbeat_at: 2026-11-29 11:53Z
 status: active
-focus: "On hv's words (decision 28): a review and design step on Claude Code account management comes next, in a new thread. vc waits for cybri-vc's research, and cc, ic and dc stand by. No design review before the research, and no code before hv's go. Open: PR #18 upstream (hold 5), and the push of main to local (hold 6)"
-claims: []
+focus: "ST232a3efb8f4d7f00 (hv's decisions 28 and 29): the review of FleetLayer's account handling is running. vc settles the outside premises (18683b52), then puts the findings to hv (efd48adf). cc, ic and dc review their parts. hv reviews the findings before anything is done with a recommendation. No code before hv's go. Open: PR #18 upstream (hold 5), and the push of main to local (hold 6)"
+claims: [ST232a3efb8f4d7f00/18683b52]
 ---
 
 # Validation Claude (vc)

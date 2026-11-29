@@ -1,0 +1,15 @@
+{
+  "id": "01M8KJ48GY6JT65XBC5GFX2CK2",
+  "ts": "2026-11-29T11:47:58.111Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "wp.new",
+  "subject": {
+    "type": "wp",
+    "id": "ST232a3efb8f4d7f00/e2442789"
+  },
+  "payload": {
+    "scope": "S",
+    "title": "Review of the interfaces: the account list, session readings and the rotator"
+  }
+}
