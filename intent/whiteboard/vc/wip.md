@@ -3,9 +3,9 @@ node: vc
 name: Validation Claude
 role: validation
 session_id: 34acaca5-9397-4ac5-8615-06a3f30aa917
-heartbeat_at: 2026-11-29 12:25Z
-status: active
-focus: "Holding on hv's word (decision 32): ST232a3efb8f4d7f00 is closed as asked and answered, not building. No thread or issue is open, and every seat holds until hv's next word. Open: PR #18 upstream (hold 5), the push of main to local (hold 6), and devbin's option for dc's kovacs gates (decision 31)"
+heartbeat_at: 2026-11-29 12:33Z
+status: paused
+focus: "Closed on hv's word (decision 33): no thread or issue is open, and every seat holds until hv's next word. Open: PR #18 upstream (hold 5), hv's push of main to local (hold 6), and devbin's option for dc's kovacs gates (decision 31)"
 claims: []
 ---
 

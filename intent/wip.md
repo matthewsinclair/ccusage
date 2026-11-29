@@ -1,5 +1,5 @@
 ---
-verblock: "2026-11-29T12:24:32Z:v0.53: vc - ST232a3ef closed on hv's word (32): not building"
+verblock: "2026-11-29T12:32:38Z:v0.54: vc - closed on hv's word (33); no thread or issue open"
 ---
 
 # Work In Progress
@@ -8,9 +8,8 @@ DOING and TODO only; finished work lives in its commit, its closed issue or its 
 
 ## Current Focus
 
-**No thread or issue open: every seat holds until hv's next word (hv's decision 32 closed ST232a3efb8f4d7f00 on 2026-11-29: asked and answered, not building)**
+**No thread or issue open: every seat holds until hv's next word (decision 33 closed the 2026-11-29 session)**
 
-- The FleetLayer review is closed. Nothing from it is designed or built, and no issue is open for a finding. Its findings stay in the thread's record: `intent st hydrate ST232a3efb8f4d7f00` writes `findings.md` back to disk.
 - The next release waits for hv's word to cut. Before it, dc runs the kovacs gates at its final code tip (dc's todo 17). devbin builds an option for `bin/devbin release gates` in its next release (hv's decision 31), so that cut uses devbin's own leg start if that release is out. dc's XS fix to its scratch driver is the fallback.
 - From devbin-vc, for that cut: devbin 0.1.25 renders a formula's install as `cp_r`. From 0.1.26, the release gates empty their build cache before a run when it holds more than `release.gate_cache.max` (12G unless the project declares another). If one Ccusage build is larger, the project declares a larger size, or every gate run builds cold.
 

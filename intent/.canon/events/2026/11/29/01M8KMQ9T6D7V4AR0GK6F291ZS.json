@@ -1,0 +1,40 @@
+{
+  "id": "01M8KMQ9T6D7V4AR0GK6F291ZS",
+  "ts": "2026-11-29T12:33:19.175Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "wb.archive",
+  "subject": {
+    "type": "node",
+    "id": "vc"
+  },
+  "payload": {
+    "kind": "message",
+    "messages": [
+      {
+        "id": "01M8KM84P1GPTZFMXBQPS87Y6K",
+        "to": "cc"
+      },
+      {
+        "id": "01M8KM84R8BK9MBHG85SN3PZ0V",
+        "to": "ic"
+      },
+      {
+        "id": "01M8KM84W9Y115YF8AADP95QXK",
+        "to": "dc"
+      },
+      {
+        "id": "01M8KMMB20PRVE0DGS1RAXJ4KJ",
+        "to": "cc"
+      },
+      {
+        "id": "01M8KMMBCXDXX1D60TF5G4W1J8",
+        "to": "ic"
+      },
+      {
+        "id": "01M8KMMBM2CA8BX582NTA5N581",
+        "to": "dc"
+      }
+    ]
+  }
+}
