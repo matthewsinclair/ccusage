@@ -3,9 +3,9 @@ node: cc
 name: Control Claude
 role: control
 session_id: d7341abe-3bf4-423a-b4e0-35734e75ef36
-heartbeat_at: 2026-11-29 11:40Z
+heartbeat_at: 2026-11-29 12:11Z
 status: active
-focus: "Standing by on hv's decision 28. Next is a review and design step on Claude Code account management, in a new thread that vc makes. cc starts no design review before vc sends its part, writes no code before hv's go and takes no Desk slot."
+focus: "ST232a3ef/4aee, the review of the model's side: the findings are in the package body (90ba685) and with vc. cc holds the claim and stands by for vc's word. No code before hv's go, and no Desk slot."
 claims: [ST232a3efb8f4d7f00/4aeed3fa]
 ---
 
