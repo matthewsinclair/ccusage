@@ -3,10 +3,10 @@ node: dc
 name: DevX Claude
 role: devx
 session_id: 629fc677-0623-406f-b2bb-79cf1c6eff33
-heartbeat_at: 2026-11-29 11:41Z
+heartbeat_at: 2026-11-29 12:03Z
 status: active
-focus: "Booted on hv's word (decision 28), standing by for vc's next word: no design review before cybri-vc's research reaches vc, no code before hv's go, no Desk slot. Todo 17 waits for vc's word, and dc's kovacs driver needs an XS fix for devbin 0.1.36 first (dc to vc, 2026-11-29 11:41Z)."
-claims: [ST232a3efb8f4d7f00/fa1b56e3]
+focus: "Standing by for vc's next word. dc's review of ST232a3efb8f4d7f00 (package fa1b56e3, proof and release cost) is done and accepted by vc (a85f86f), and hv reviews the findings before any design. No code before hv's go, no Desk slot. Todo 17 waits for vc's word, and its first step is the kovacs driver's XS fix for the devbin of the day."
+claims: []
 ---
 
 # DevX Claude (dc)
