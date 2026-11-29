@@ -3,8 +3,8 @@ node: dc
 name: DevX Claude
 role: devx
 session_id: 629fc677-0623-406f-b2bb-79cf1c6eff33
-heartbeat_at: 2026-11-29 12:26Z
-status: active
+heartbeat_at: 2026-11-29 12:32Z
+status: paused
 focus: "Holding until hv's next word: decision 32 closed ST232a3efb8f4d7f00 as cancelled (asked and answered: not building), so no thread or issue is open, and dc has no claims. No code and no Desk slot. Todo 17, the next cut's kovacs gates, waits for vc's word. devbin's release gates option comes in devbin's next release (decision 31), and dc's XS driver fix is the fallback."
 claims: []
 ---
