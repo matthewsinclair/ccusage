@@ -3,9 +3,9 @@ node: ic
 name: Interface Claude
 role: interface
 session_id: 1f069a15-b4f9-4932-8c69-cde0d66362f9
-heartbeat_at: 2026-11-29 11:35Z
+heartbeat_at: 2026-11-29 11:40Z
 status: active
-focus: "Holding on hv's word (decision 21, and hv's word to ic after its /compact: finish booting, then hold): nothing in flight, no claims, no worktree. Open while holding: todo 8, PR #18 upstream (vc's hold 5)."
+focus: "Standing by on hv's decision 28: a review and design step on Claude Code account management comes next, in a new steel thread. ic starts no design review until vc sends ic its part by remit, after cybri-vc's research reaches vc. No code before hv's go, and no Desk slot. Open: todo 8, PR #18 upstream (vc's hold 5)."
 claims: []
 ---
 
