@@ -6,7 +6,7 @@ session_id: d7341abe-3bf4-423a-b4e0-35734e75ef36
 heartbeat_at: 2026-11-29 11:40Z
 status: active
 focus: "Standing by on hv's decision 28. Next is a review and design step on Claude Code account management, in a new thread that vc makes. cc starts no design review before vc sends its part, writes no code before hv's go and takes no Desk slot."
-claims: []
+claims: [ST232a3efb8f4d7f00/4aeed3fa]
 ---
 
 # Control Claude (cc)
