@@ -3,6 +3,7 @@
   "text": "For each of the seven insights, the record says how its change is proven without a real login, and what it adds to a release.",
   "kind": "non-test",
   "state": {
-    "is": "unsatisfied"
+    "is": "satisfied",
+    "evidence": "The body of package fa1b56e3 at a2050a7: dc's findings give the proof, the release cost, the install and the size for each of the seven insights. vc read it against the brief."
   }
 }

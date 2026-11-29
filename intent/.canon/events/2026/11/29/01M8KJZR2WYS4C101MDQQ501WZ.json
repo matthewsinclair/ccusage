@@ -1,0 +1,14 @@
+{
+  "id": "01M8KJZR2WYS4C101MDQQ501WZ",
+  "ts": "2026-11-29T12:02:58.780Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "ac.satisfy",
+  "subject": {
+    "type": "ac",
+    "id": "ST232a3efb8f4d7f00/AC-fa1b56e3.1"
+  },
+  "payload": {
+    "evidence": "The body of package fa1b56e3 at a2050a7: dc's findings give the proof, the release cost, the install and the size for each of the seven insights. vc read it against the brief."
+  }
+}

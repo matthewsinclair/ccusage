@@ -2,7 +2,7 @@
 wp_id: WP-fa1b
 title: Review of proof and release cost: tests, the Linux leg and installs
 scope: XS
-status: WIP
+status: Done
 ---
 
 # WP-fa1b: Review of proof and release cost: tests, the Linux leg and installs
