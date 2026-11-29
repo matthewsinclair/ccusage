@@ -1814,6 +1814,11 @@
       "id": "01M7MGFXG376NJNDDPH8Y54M77",
       "sender": "ic",
       "handled_at": "2026-11-17T10:23:42.925Z"
+    },
+    {
+      "id": "01M8KHJF1E83AGPCPB7VSHEFSE",
+      "sender": "ic",
+      "handled_at": "2026-11-29T11:40:07.845Z"
     }
   ]
 }
