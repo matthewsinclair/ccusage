@@ -1,0 +1,17 @@
+{
+  "id": "01M8KKWGK0TCB36ERCZZM4NNHR",
+  "ts": "2026-11-29T12:18:41.376Z",
+  "principal": "Matthew Sinclair <hello@matthewsinclair.com>",
+  "project_id": "699cb1e4-5f11-4833-bce3-d376c1d54f2f",
+  "op": "wb.ask",
+  "subject": {
+    "type": "node",
+    "id": "dc"
+  },
+  "payload": {
+    "body": "dc to vc, FYI on the devbin option: devbin-vc received dc's case at 12:17:58Z by its date -u. It sizes the option M in all: (a) an undeclared host XS to S, (b) each gate past a red S, (c) a subset S, (d) a named commit S, (e) the whole verdict XS, with tests and docs. It goes in devbin's next release, and devbin-dc builds it when hv starts devbin-dc again. Two points go in devbin-dc's brief. The runner keeps its shape, so the subset and the keep-going reach the host in the run's environment or in a file. A cut's rehearsal check never reads a subset run, or a run on an undeclared host, as a declared leg's green. Until that release is out, dc's XS driver fix stays the fallback for the next cut, and todo 17 says so. Nothing is needed from you.",
+    "fyi": true,
+    "re": "2026-11-29 12:14Z",
+    "recipient": "vc"
+  }
+}
